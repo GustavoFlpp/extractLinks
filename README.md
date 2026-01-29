@@ -117,10 +117,6 @@ extractLinks/
 - **requests** - Verificação HTTP
 - **openpyxl** - Exportação Excel
 
-## 📝 Licença
-
-MIT License
-
 ## 👤 Autor
 
-Desenvolvido para automatizar a curadoria de referências bibliográficas em projetos educacionais.
+Desenvolvido por Gustavo Felippe.
